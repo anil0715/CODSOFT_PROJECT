@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anil Meena | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #fff; color: #333; }
+
+    header {
+      background: #222; color: #fff; padding: 15px 50px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0; z-index: 1000;
+    }
+    header .logo { font-size: 17px; font-weight: bold; }
+    header nav ul { list-style: none; display: flex; }
+    header nav ul li { margin-left: 20px; }
+    header nav ul li a { color: #fff; text-decoration: none; font-weight: 500; }
+    header nav ul li a:hover { color: #00aaff; }
+
+    .hero {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 60px 50px; background: #444; color: #fff; flex-wrap: wrap;
+    }
+    .hero-text { max-width: 500px; }
+    .hero-text h1 { font-size: 40px; margin-bottom: 20px; }
+    .hero-text p { font-size: 18px; margin-bottom: 30px; }
+    .hero-text .btn {
+      display: inline-block; background: #007bff; color: #fff;
+      padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold;
+    }
+    .hero-text .btn:hover { background: #0056b3; }
+    .hero img { width: 300px; border-radius: 40px;; height: 110%;}
+
+    section { padding: 80px 50px; }
+    section h2 { font-size: 28px; margin-bottom: 20px; text-align: center; }
+
+    #about { background: #f9f9f9; display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; }
+    #about img {height: 30pc; width: 24pc;}
+    #about .about-text { max-width: 600px; }
+    #about .btn { background: #007bff; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    #about .btn:hover { background: #0056b3; }
+
+    .skills-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .skills-list li {
+      list-style: none; background: #007bff; color: #fff;
+      padding: 10px 20px; border-radius: 20px;
+    }
+
+    .projects-grid, .services-grid, .works-grid, .blog-grid {
+      display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 20px;
+    }
+    .projects-grid .card img,
+    .services-grid img,
+    .works-grid img,
+    .blog-grid img {
+      width: 100%;
+      height: 500px;   /* apni desired height dal sakte ho */
+      object-fit:fill;  /* image ko crop karke pura box fill karega */
+      border-radius: 8px; /* optional for rounded corners */
+    }
+
+    .card {
+      background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden;
+    }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .card-body { padding: 15px; }
+    .card-body h3 { margin-bottom: 10px; }
+    .card-body p { margin-bottom: 10px; font-size: 14px; color: #555; }
+
+    .testimonials { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .testimonial {
+      background: #f1f1f1; padding: 20px; border-radius: 10px;
+      max-width: 300px; text-align: center;
+    }
+
+    .experience-list { max-width: 700px; margin: auto; }
+    .experience-item { margin-bottom: 20px; }
+    .experience-item h3 { margin-bottom: 5px; }
+
+    .contact-info { text-align: center; }
+    .contact-info p { margin-bottom: 10px; }
+
+    footer { text-align: center; padding: 20px; background: #222; color: #fff; }
+
+    @media(max-width:768px) {
+      .hero { flex-direction: column; text-align: center; }
+      #about { flex-direction: column; text-align: center; }
+    }
+  </style>
+  </head>
+</head>
+<body>
+  <header>
+    <div class="logo">
+  <h1>Online Portfolio</h1>
+  <p class="tagline">Just another my blog site</p>
+</div>
+
+    <nav>
+      <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about me">ABOUT ME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#skill">SKILL</a></li>
+        <li><a href="#testimonial">TESTIMONIAL</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li>
+        <li><a href="#works">WORKS</a></li>
+        <li><a href="#blog">BLOG</a></li>
+        <li><a href="#contact us">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Hi, I’m <span style="color:#00aaff">Anil Meena</span></h1>
+      <p>I am a beginner web developer passionate about learning HTML, CSS, and JavaScript.  
+         I love creating clean, responsive websites and improving my skills day by day.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+    <img src="assets/anil1.png" alt="My Photo">
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <img src="assets/chh.png" alt="About me">
+    <div class="about-text">
+      <h2>ABOUT ME</h2>
+      <p style="margin-bottom:20px;">
+        <strong>I am learning web development and exploring new technologies. I focus on writing clean code and building user-friendly interfaces.</strong><br><br> Software Developers use software development languages and tools to write, edit, maintain, and test computer software. Software Developers follow the software development lifecycle (SDLC) to plan, design, build, test. and deploy software applications, ranging from websites and mobile applications to web applications and video games. In addition to creating new software, Software Developers improve and maintain the working order of existing software.</p>
+      <a href="assets/resume.pdf" target="_blank" class="btn">view Resume</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul class="skills-list">
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Responsive Design</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <img src="assets/clac.png" alt="Calculator Project">
+        <div class="card-body">
+          <h3>Calculator</h3>
+          <p>A simple calculator made using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/portf.png" alt="Portfolio Project">
+        <div class="card-body">
+          <h3>My Portfolio</h3>
+          <p>This portfolio website itself, fully responsive and clean design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <h2>My Works</h2>
+    <div class="works-grid">
+      <div class="card"><img src="assets/landing.png" alt=""><div class="card-body"><h3>Landing Page</h3><p>A responsive landing page project.</p></div></div>
+      <div class="card"><img src="assets/image.png" alt=""><div class="card-body"><h3>E-commerce Template</h3><p>A basic online shop template.</p></div></div>
+    </div>
+  </section>
+  
+  <!-- Services -->
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="services-grid">
+      <div class="card"><div class="card-body"><h3>Web Design</h3><p>Modern and responsive website designs.</p></div></div>
+      <div class="card"><div class="card-body"><h3>Frontend Development</h3><p>Clean and efficient coding with HTML, CSS, and JS.</p></div></div>
+      <div class="card"><div class="card-body"><h3>UI/UX</h3><p>User-friendly and attractive interfaces.</p></div></div>
+    </div>
+  </section>
+
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>My Experience</h2>
+    <div class="experience-list">
+      <div class="experience-item">
+        <h3>Web Development Intern</h3>
+        <p>Worked on small projects using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="experience-item">
+        <h3>Personal Projects</h3>
+        <p>Created multiple self-learning projects like calculators, portfolios, and landing pages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>My Blog</h2>
+    <div class="blog-grid">
+      <div class="card"><div class="card-body"><h3>Learning HTML & CSS</h3><p>My journey of learning web development step by step.</p></div></div>
+      <div class="card"><div class="card-body"><h3>Responsive Design Tips</h3><p>How I make my websites mobile-friendly.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="testimonial"><p>"Anil is hardworking and passionate about web development!"</p><strong>- Soham</strong></div>
+      <div class="testimonial"><p>"He creates clean and responsive websites. Highly recommended."</p><strong>- Mahendra</strong></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p><strong>Email:</strong> anilmeena9036@gmail.com</p>
+      <p><strong>Phone:</strong> +91-9785995540</p>
+    </div>
+  </section>
+
+  <footer><p>© 2025 Anil Meena. All Rights Reserved.</p></footer>
+</body>
+</html>
